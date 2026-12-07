@@ -458,6 +458,110 @@
     "pdfs/2612.02329_slides.en.pdf": {
       "bytes": 1478193,
       "sha256": "49606b3c0326308202fdd7b37353177dda50173059f3e2ede5fa8940412f9b2f"
+    },
+    "pdfs/2612.05284_slides.pdf": {
+      "bytes": 1130428,
+      "sha256": "a9ad30a59b26ae3918029fd02a4dce5471ada1aa514e772064a0fb045994acfd"
+    },
+    "pdfs/2612.05284_slides.en.pdf": {
+      "bytes": 925116,
+      "sha256": "96898523a92105274bef8631a0dc304e32c41fbeca05ee2ded99d6a729af8ee2"
+    },
+    "pdfs/2611.38824_slides.pdf": {
+      "bytes": 985744,
+      "sha256": "fffe5e8d420eedcecbf4197b3ceacc0f0b4f902747ed3f318b2915b36aec2dda"
+    },
+    "pdfs/2611.38824_slides.en.pdf": {
+      "bytes": 780575,
+      "sha256": "bf08a7b90be3fa9f3a98f4bcf1b15e9a1a0b2b6e619ed25ed7bbb38f05f4e6a7"
+    },
+    "pdfs/2611.38624_slides.pdf": {
+      "bytes": 1102246,
+      "sha256": "8e7e59bae35a86d9acbac72228bbd8cdd5eb522db5afec521a627571397d3588"
+    },
+    "pdfs/2611.38624_slides.en.pdf": {
+      "bytes": 829460,
+      "sha256": "7d8080b51c27c8db53cc7469bd258691db6d6dfef4837ca5c0b6c8239193a6a9"
+    },
+    "pdfs/2611.38651_slides.pdf": {
+      "bytes": 1820313,
+      "sha256": "0241349a3e91ed6be7e21be1d5e56e5946a7425c74b40d60937fae359c7da42f"
+    },
+    "pdfs/2611.38651_slides.en.pdf": {
+      "bytes": 1593344,
+      "sha256": "782a6a8c68fbd018a62af5794aa916bced4018a2dab6fc85b1aa8a932847f963"
+    },
+    "pdfs/2611.40739_slides.pdf": {
+      "bytes": 2030917,
+      "sha256": "c95c525cdc3c2117175e79fa5d2b2ef8bd452305e3d6a672b64fcc1ea53855b3"
+    },
+    "pdfs/2611.40739_slides.en.pdf": {
+      "bytes": 1782310,
+      "sha256": "b1a83488af3b32c3bfd299507fe48ae4ec8e8ff41dfee7bef10c4e6fdd235242"
+    },
+    "pdfs/2612.07941_slides.pdf": {
+      "bytes": 867549,
+      "sha256": "4fd768ab3f6cc5e097d30b207f6800198ec35a2ae79cab4a4a510a0d65964b7a"
+    },
+    "pdfs/2612.07941_slides.en.pdf": {
+      "bytes": 657969,
+      "sha256": "2cdb9ac75a4a462f86555ca518b85e0ee583664cf144d576a50cea1de8696062"
+    },
+    "pdfs/2611.36923_slides.pdf": {
+      "bytes": 1693544,
+      "sha256": "838c20adbce7e9a3c632944c612bef2ad021a362784dc17454b94ea8a3c4f837"
+    },
+    "pdfs/2611.36923_slides.en.pdf": {
+      "bytes": 1470205,
+      "sha256": "608508f001f1cf505f8badfc470df5520103c7493107bc689bcea03778fd73be"
+    },
+    "pdfs/2612.01730_slides.pdf": {
+      "bytes": 4307208,
+      "sha256": "e527f6680935eb86213c17324a1a7a657d9aba1eab4e66c478c59bb0134ad08b"
+    },
+    "pdfs/2612.01730_slides.en.pdf": {
+      "bytes": 4051430,
+      "sha256": "2d1703e219a4aa6954172de00776e23fcd37cb0f964b3bd2d2a641d599b011d9"
+    },
+    "pdfs/2612.05699_slides.pdf": {
+      "bytes": 1551298,
+      "sha256": "2e9878755e03397d29439de0995428e89b5b606cae573286f879d7e91c01690d"
+    },
+    "pdfs/2612.05699_slides.en.pdf": {
+      "bytes": 1313040,
+      "sha256": "349c791298af27ac0fa09e33821864253cbb2993b826b3f9c00dac189974b528"
+    },
+    "pdfs/2612.07087_slides.pdf": {
+      "bytes": 805214,
+      "sha256": "4c30b7a6feb654c3c50ba9fb64fb494b76bfe5139aa3f8ac1f351cfa36ca8ba8"
+    },
+    "pdfs/2612.07087_slides.en.pdf": {
+      "bytes": 624668,
+      "sha256": "0b346cd61490a6175ed32337a2d80ab7b3d0b6fa0ed682eaead7a5a473d24505"
+    },
+    "pdfs/2612.07985_slides.pdf": {
+      "bytes": 1023979,
+      "sha256": "2d70321c4bcf27a0c7c7b451f7950d24112f41ee737f22e75b2ae69250b0b731"
+    },
+    "pdfs/2612.07985_slides.en.pdf": {
+      "bytes": 797494,
+      "sha256": "aeda38f1efb8063f8d8eafebe04f9c70b0f5aded0b92feb3db8f602940f03a3a"
+    },
+    "pdfs/2611.39249_slides.pdf": {
+      "bytes": 2064947,
+      "sha256": "02536d8da76f64e095514c0219ece539907970f8d3e5fce158b35284350dd300"
+    },
+    "pdfs/2611.39249_slides.en.pdf": {
+      "bytes": 1827205,
+      "sha256": "4e1e2e1f692c15632904afecb128926b84f74171b87fff3c5c53bb871e8f2006"
+    },
+    "pdfs/2612.07080_slides.pdf": {
+      "bytes": 2228115,
+      "sha256": "04894e67607783be5dfedc707dea120d5f8f260a0825cd1b0c028a6025db6bfb"
+    },
+    "pdfs/2612.07080_slides.en.pdf": {
+      "bytes": 1922449,
+      "sha256": "33f38b684804070aeed23b3b6b20a21f2aca2b433c215d1ed52ff45f91387bb2"
     }
   }
 }
