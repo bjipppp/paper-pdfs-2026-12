@@ -674,6 +674,222 @@
     "pdfs/2612.04896_slides.en.pdf": {
       "bytes": 663115,
       "sha256": "64a085928bc634359020fcbd03b30a070ec8b1369f18882269e75de1a47d86f3"
+    },
+    "pdfs/2612.16918_slides.pdf": {
+      "bytes": 1536594,
+      "sha256": "17e2d2e953f11040a4d00ec398e9843dee7241f980629dd732b730d96a39f284"
+    },
+    "pdfs/2612.16918_slides.en.pdf": {
+      "bytes": 1329678,
+      "sha256": "c444e34890d16be4d53cf8316bb387f128b7eb4a8b3fe2ddd29b5e6febab2f1d"
+    },
+    "pdfs/2612.14377_slides.pdf": {
+      "bytes": 1367556,
+      "sha256": "643ff6f50e5265baa5ae20727fe9b2fc0f6913484e35c1f03aed961b31ae61de"
+    },
+    "pdfs/2612.14377_slides.en.pdf": {
+      "bytes": 1100303,
+      "sha256": "d890f2d9e574649f7c43cd4d09991cda1efd7dd53691882a560cb392ee7fd2be"
+    },
+    "pdfs/2612.17172_slides.pdf": {
+      "bytes": 1632944,
+      "sha256": "a38745f46eecfdd9e2c46959a1eb7fcced02eba1e8e30b3668be0a8520e50d1d"
+    },
+    "pdfs/2612.17172_slides.en.pdf": {
+      "bytes": 1404880,
+      "sha256": "223e9a4593a5994ab0b16b8ef4d7040620f4f0990b44cbb435c21abfd9a16fcf"
+    },
+    "pdfs/2612.09718_slides.pdf": {
+      "bytes": 2110481,
+      "sha256": "cd51197a1f48bcabce82eee7e6947e2584a843202e2289c9bd9b0e314520a1a6"
+    },
+    "pdfs/2612.09718_slides.en.pdf": {
+      "bytes": 1890428,
+      "sha256": "bda8b8e6c7807d0ccc5c9be6dcf3c529f171c9b0b9bb3c603ec227e9f93c348f"
+    },
+    "pdfs/2612.17132_slides.pdf": {
+      "bytes": 1265848,
+      "sha256": "8d1d154aed04d0c7d78f1fe51281132e2e3019c4cc2b0b7e46ae344184fda1d8"
+    },
+    "pdfs/2612.17132_slides.en.pdf": {
+      "bytes": 1047538,
+      "sha256": "954c1c36919976315aba4aad2fab8d51de7628291cfc49bcf49aa768e8bad283"
+    },
+    "pdfs/2612.00978_slides.pdf": {
+      "bytes": 2829830,
+      "sha256": "a8cea7a5523ea3c743ae6460b8ff58f6493d2ba378b3924b26b6023abc923063"
+    },
+    "pdfs/2612.00978_slides.en.pdf": {
+      "bytes": 2534938,
+      "sha256": "b15657d864d2961f36ed7767c7c8738120e18570d0e4ec29e249f7df42d7a86b"
+    },
+    "pdfs/2612.14355_slides.pdf": {
+      "bytes": 1616505,
+      "sha256": "3bdd6c2a448c91849a5e5ce30b8b371243863759b0fcf8b7c4a86b6383eedb2b"
+    },
+    "pdfs/2612.14355_slides.en.pdf": {
+      "bytes": 1412390,
+      "sha256": "2bc83dff9e66a6186d5bcd62d60500ceae78d7c0a0cc3c977dece373da053bb7"
+    },
+    "pdfs/2612.12528_slides.pdf": {
+      "bytes": 1145642,
+      "sha256": "a7d91027c1139a507b0296f34bcf18e3695b9fa4df64088ca2d3c8c744d7839a"
+    },
+    "pdfs/2612.12528_slides.en.pdf": {
+      "bytes": 911528,
+      "sha256": "bed6c712a0042ade2012ba8db736e2275105cd06b54aa4ce02cd5bb9338ba4ff"
+    },
+    "pdfs/2612.01887_slides.pdf": {
+      "bytes": 1483379,
+      "sha256": "526aac44862d72da3308ce0a8b2e99bf7740758c37d3dedb6d367e34fe078fc7"
+    },
+    "pdfs/2612.01887_slides.en.pdf": {
+      "bytes": 1258815,
+      "sha256": "5ca20167d1175976b8102689664a1d4acf8aea537b9ad1d3b3ee3c10c5bd4e47"
+    },
+    "pdfs/2612.07966_slides.pdf": {
+      "bytes": 1048637,
+      "sha256": "874c76f73db10b3f6974c5e68961a72eff82c9d5958121f9d821ad7e7a12c399"
+    },
+    "pdfs/2612.07966_slides.en.pdf": {
+      "bytes": 864047,
+      "sha256": "878fa2745cbec9d386849774b7926de404d1e806c02292d042c8e0cd4cc1cefb"
+    },
+    "pdfs/2612.15352_slides.pdf": {
+      "bytes": 1556121,
+      "sha256": "cf823947ee6835df0195507deb0b5778b3014d7ed90a07ac1c73970ded3a9e78"
+    },
+    "pdfs/2612.15352_slides.en.pdf": {
+      "bytes": 1296884,
+      "sha256": "b7cf3a3d25dd18cc3fed985a600551ec9ee8460278e0acc5ae80fe19c68b96a1"
+    },
+    "pdfs/2612.07734_slides.pdf": {
+      "bytes": 1296022,
+      "sha256": "0120b8678fa934b582997c27750c1766ba0ca4a75d1b6f9121cd6a75a901614f"
+    },
+    "pdfs/2612.07734_slides.en.pdf": {
+      "bytes": 1086301,
+      "sha256": "1be8ee094d5612c0c3f1efcee5e9c9fb9f8ecbf1d5297acc533bfc08da6c3bca"
+    },
+    "pdfs/2612.11416_slides.pdf": {
+      "bytes": 1065169,
+      "sha256": "1776c086716005cd72aee4280d38f146b27fe05d848256d4775c63563d55bc35"
+    },
+    "pdfs/2612.11416_slides.en.pdf": {
+      "bytes": 860234,
+      "sha256": "2e877e85a91ee2f133db78e17d004e948e98bee8a133898646994d99fd5814a0"
+    },
+    "pdfs/2612.14607_slides.pdf": {
+      "bytes": 1196266,
+      "sha256": "c533466e2108109951b0646e0bbe3c2e30964ef8a8571223bd24e15eea467cb5"
+    },
+    "pdfs/2612.14607_slides.en.pdf": {
+      "bytes": 980282,
+      "sha256": "aa827650cd6aa44531a863189c1209e0dc79a797e5d355ab25d9476fa23bfaaf"
+    },
+    "pdfs/2612.14234_slides.pdf": {
+      "bytes": 988180,
+      "sha256": "9e589573af1a517b258e353748ac508a1093e19d833ab1375723fec156552de7"
+    },
+    "pdfs/2612.14234_slides.en.pdf": {
+      "bytes": 811465,
+      "sha256": "92fdfec7b33b34d3c20c464f1dba8eb90e212db6cffc8110084c47857af355b7"
+    },
+    "pdfs/2612.15683_slides.pdf": {
+      "bytes": 1135630,
+      "sha256": "b8ece97ce1e89ac44a51d0c2fae644bc03d614167ef0f11e99fd77276328d3fb"
+    },
+    "pdfs/2612.15683_slides.en.pdf": {
+      "bytes": 881195,
+      "sha256": "be5a704b575d47dbe8a0d5844afa5aab24a1f74912b14c3695a1573980913b69"
+    },
+    "pdfs/2612.04135_slides.pdf": {
+      "bytes": 1068043,
+      "sha256": "1f2f2245e5963286388105972b589f476cafeff179fa7c5423db6a880dd9ed64"
+    },
+    "pdfs/2612.04135_slides.en.pdf": {
+      "bytes": 846926,
+      "sha256": "0b1840cb300ba2e808104dac38e267d08fdbf2b78853f383abcd82abc1d6726d"
+    },
+    "pdfs/2612.13611_slides.pdf": {
+      "bytes": 1980495,
+      "sha256": "06d7c70b88d937232a2efbfcbafa84af02e9566e4259ff5fcdb022d0be1b42c3"
+    },
+    "pdfs/2612.13611_slides.en.pdf": {
+      "bytes": 1754483,
+      "sha256": "8e1fde5890ae6df884b936deacbca3763d3522bc3acce9d0700993c0feb69eb0"
+    },
+    "pdfs/2612.14021_slides.pdf": {
+      "bytes": 1360125,
+      "sha256": "9eb07e3136939b4d04a31551590f0ade4e6dd3947aeb985d265b43ba7c847ddb"
+    },
+    "pdfs/2612.14021_slides.en.pdf": {
+      "bytes": 1103518,
+      "sha256": "3155a2db4d06bb574d1c322c5280a9f91766818804f042d8fd0bdce7e08b8087"
+    },
+    "pdfs/2612.02194_slides.pdf": {
+      "bytes": 945101,
+      "sha256": "a406aec3779b73740403f49927c62a144292f59274f070add9a833e7fe235bce"
+    },
+    "pdfs/2612.02194_slides.en.pdf": {
+      "bytes": 745247,
+      "sha256": "6d90b7c9953ab104f6f2c078ac15b039f866526333c734a280f715ff175e06ae"
+    },
+    "pdfs/2612.14271_slides.pdf": {
+      "bytes": 1938325,
+      "sha256": "1bab0d2401e0ec20847ed2fc7ff9ba3e5e73bc3429aacc4bcfea449fe27c998a"
+    },
+    "pdfs/2612.14271_slides.en.pdf": {
+      "bytes": 1707375,
+      "sha256": "188791caea0c2327ad32ca7ce34f36afca6094d4e98aaaa66169a4c6653655c9"
+    },
+    "pdfs/2612.13810_slides.pdf": {
+      "bytes": 1610087,
+      "sha256": "5236103d27c5edfb21fe9df22df5b4546500869795a1bda23bb0019c7e9b7c0d"
+    },
+    "pdfs/2612.13810_slides.en.pdf": {
+      "bytes": 1318513,
+      "sha256": "8ba9be3968fb5d186f3d2484c46bafa0909df1cc93b89d04c5f17d416733a111"
+    },
+    "pdfs/2612.15277_slides.pdf": {
+      "bytes": 2161805,
+      "sha256": "1575c7a86bb66d7a273a5c4f41448d0f3e8c5fb619ea35a3bb5801a8c98e1c53"
+    },
+    "pdfs/2612.15277_slides.en.pdf": {
+      "bytes": 1926821,
+      "sha256": "d82e976496b56430047362b288ae3ef4324db5a8b9bbb3cd0788c1dd553902c8"
+    },
+    "pdfs/2612.16508_slides.pdf": {
+      "bytes": 1162323,
+      "sha256": "c32fb6fa87f937ab28d31f0c7ca85500f12806545015f438784a6ee8faff0c29"
+    },
+    "pdfs/2612.16508_slides.en.pdf": {
+      "bytes": 949041,
+      "sha256": "cf7f1f9d4106f59d3695de7c951ca0f46ace9c9d1281c3e011efb97dc7ace87a"
+    },
+    "pdfs/2611.37830_slides.pdf": {
+      "bytes": 858076,
+      "sha256": "85619ffb4c4e581609c25f02a1623d7606e63f2646e975471abcf09cfc2e1a61"
+    },
+    "pdfs/2611.37830_slides.en.pdf": {
+      "bytes": 627638,
+      "sha256": "42657f6aaec4a6ef2a4c892cd0ee44e8fdfdd7cb348946a3e8bfe4421139dbdc"
+    },
+    "pdfs/2612.09231_slides.pdf": {
+      "bytes": 2170404,
+      "sha256": "97092f0a95041de94336d833d5e280695bcec204950c2496dd6082a2f27b876c"
+    },
+    "pdfs/2612.09231_slides.en.pdf": {
+      "bytes": 1952170,
+      "sha256": "fbcd851eea3fb7b8cca62cbd01f208d4ea985adc456306bbc4967506a2867cde"
+    },
+    "pdfs/2612.12068_slides.pdf": {
+      "bytes": 975873,
+      "sha256": "86570858a2066e5e7681736657e944a381981893a64474e09b776a24ee45be2a"
+    },
+    "pdfs/2612.12068_slides.en.pdf": {
+      "bytes": 732383,
+      "sha256": "220c7ee9759e0bbb094c191323016cd3ab1fc497427144bb3a868af7dce6c859"
     }
   }
 }
