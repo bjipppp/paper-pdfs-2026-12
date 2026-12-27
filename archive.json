@@ -1570,6 +1570,14 @@
     "pdfs/2612.41052_slides.en.pdf": {
       "bytes": 832928,
       "sha256": "5c418efbcfbe74cd6423f2e5091c40389bf1a6393868910c435dc5c782195f82"
+    },
+    "pdfs/2612.30876_slides.pdf": {
+      "bytes": 1091258,
+      "sha256": "54fab5ecc3df439654c5c7e02e85c685af8565de854657a8502a1197ebe22ad5"
+    },
+    "pdfs/2612.30876_slides.en.pdf": {
+      "bytes": 848331,
+      "sha256": "c98442928f50fa9f3e87f87f5ea6f627bfa0484d9dedef719cbd2b1d95cd7bc6"
     }
   }
 }
